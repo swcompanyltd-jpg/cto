@@ -1,0 +1,58 @@
+{
+  "none": {
+    "enabled": false
+  },
+  "amazon_primary": {
+    "enabled": true,
+    "title": "🛒 Buy {product_name} on Amazon",
+    "text": "Get the best price on {product_name} with fast shipping and easy returns. Prime members enjoy free delivery and exclusive deals.",
+    "button_text": "Check Current Price on Amazon",
+    "button_url": "{affiliate_url}",
+    "position": "after_content",
+    "style": "primary",
+    "target": "_blank",
+    "show_price": true,
+    "show_product_card": true
+  },
+  "price_comparison": {
+    "enabled": true,
+    "title": "💲 Best Price for {product_name}",
+    "text": "We track prices across multiple sellers. Current lowest price on Amazon includes free shipping for Prime members. Price last updated {last_updated}.",
+    "button_text": "View Best Deal Now",
+    "button_url": "{affiliate_url}",
+    "style": "secondary",
+    "show_price": true,
+    "show_savings": true,
+    "show_prime_badge": true
+  },
+  "comparison_table": {
+    "enabled": true,
+    "title": "🔍 Compare {product_name} with Alternatives",
+    "text": "See how {product_name} stacks up against similar products. Compare prices, features, and customer ratings side-by-side.",
+    "button_text": "View Comparison Table",
+    "button_url": "{affiliate_url}",
+    "style": "accent",
+    "show_comparison_table": true,
+    "products_count": 3
+  },
+  "review_summary": {
+    "enabled": true,
+    "title": "⭐ Customer Reviews for {product_name}",
+    "text": "{rating} out of 5 stars based on {review_count} customer reviews. {percentage}% of buyers recommend this product.",
+    "button_text": "Read All Reviews on Amazon",
+    "button_url": "{affiliate_url}",
+    "style": "minimal",
+    "show_rating": true,
+    "show_review_count": true
+  },
+  "bundle_deal": {
+    "enabled": true,
+    "title": "🎁 {product_name} Bundle Deal",
+    "text": "Save more by purchasing {product_name} in a bundle with essential accessories. Limited time offer for Amazon Prime members.",
+    "button_text": "View Bundle Options",
+    "button_url": "{affiliate_url}",
+    "style": "primary",
+    "show_bundle_products": true,
+    "bundle_count": 3
+  }
+}
